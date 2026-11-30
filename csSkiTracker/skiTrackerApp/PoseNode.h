@@ -15,6 +15,6 @@ public:
   void setPose(const csLie::SE3d &pose);
 
   template <typename Derived> void oplus(const Eigen::MatrixBase<Derived> &oplus) {
-    _pose = csLie::se3Exp(csLie::se3Log(csLie::se3Exp(csLie::SE3Algd(oplus)) * _pose));
+    _pose = csLie::se3Exp(csLie::se3Log(csLie::se3Exp(csLie::SE3Tangentd(oplus)) * _pose));
   }
 };

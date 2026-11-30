@@ -44,12 +44,12 @@ class SinglePointSection
 public:
   SinglePointSection(const Eigen::Vector3d &point) : _point(point) { this->parametersReady(); }
 
-  virtual const Eigen::Vector3d &parameter(csNelson::NodeId i) const {
+  const Eigen::Vector3d &parameter(csNelson::NodeId i) const override {
     assert(i.id() == 0);
     assert(i.type() == csNelson::NodeType::Variable);
     return _point;
   }
-  virtual Eigen::Vector3d &parameter(csNelson::NodeId i) {
+  Eigen::Vector3d &parameter(csNelson::NodeId i) override {
     assert(i.id() == 0);
     assert(i.type() == csNelson::NodeType::Variable);
     return _point;
@@ -69,11 +69,11 @@ class ReprojErr : public SinglePointSection::EdgeUnary<ReprojErr> {
   Eigen::Vector2d error;
 
 public:
-  ReprojErr(const Eigen::Vector2d &imgPoint, const ProjectionMatrix &Pmat) : imgPoint(imgPoint), Pmat(Pmat) {}
+  ReprojErr(const Eigen::Vector2d &point, const ProjectionMatrix &projection) : imgPoint(point), Pmat(projection) {}
 
   virtual ~ReprojErr() {}
 
-  void update(bool hessians) {
+  void update(bool hessians) override {
     if (hessians) {
       Eigen::Vector2d repr = ProjectionMatrixEstimate::proj3DPoints2img(Pmat, this->parameter(), jacobian);
       error = repr - imgPoint;

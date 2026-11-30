@@ -95,10 +95,10 @@ Eigen::Matrix3Xd ImgCalibPoints::viewRaysUnit(const CameraDistModel &camera) con
 
 Problem::Problem(int nMovingCameras, const Eigen::Matrix3Xd &calibWorldPoints, const QString &f1, int s1,
                  const QString &f2, int s2)
-    : _T_W_wrt_view2(nMovingCameras, std::make_pair(false, Eigen::Isometry3d::Identity())),
-      _view2CamPar(nMovingCameras), _view2CalibPoints(nMovingCameras), _calibWorldPoints(calibWorldPoints),
-      _framesMeas(nMovingCameras), _framesSkierPoints(nMovingCameras), _framesSkierModel(nMovingCameras), pole_tol(.2),
-      _folderPathView1(f1), _s1(s1), _folderPathView2(f2), _s2(s2) {
+    : pole_tol(.2), _view2CamPar(nMovingCameras),
+      _T_W_wrt_view2(nMovingCameras, std::make_pair(false, Eigen::Isometry3d::Identity())), _framesMeas(nMovingCameras),
+      _framesSkierPoints(nMovingCameras), _framesSkierModel(nMovingCameras), _calibWorldPoints(calibWorldPoints),
+      _view2CalibPoints(nMovingCameras), _folderPathView1(f1), _folderPathView2(f2), _s1(s1), _s2(s2) {
   this->identifyPoles();
 }
 

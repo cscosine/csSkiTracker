@@ -39,8 +39,8 @@ def install_csskitracker_build_dependencies(
         org="cscosine",
         git_repo="third_party_base_libs",
         project_name="third_party_base_libs",
-        project_version="0.1.1",
-        release_tag="v0.1.1",
+        project_version="0.1.2",
+        release_tag="v0.1.2-rc1",
     )
 
     csfoundation_provider = ManifestGithub(
@@ -48,8 +48,8 @@ def install_csskitracker_build_dependencies(
         org="cscosine",
         git_repo="csfoundation",
         project_name="csfoundation",
-        project_version="0.1.1",
-        release_tag="v0.1.1",
+        project_version="0.2.0",
+        release_tag="v0.2.0-rc1",
     )
 
     csoptimization_provider = ManifestGithub(
@@ -57,8 +57,8 @@ def install_csskitracker_build_dependencies(
         org="cscosine",
         git_repo="csoptimization",
         project_name="csoptimization",
-        project_version="0.1.1",
-        release_tag="v0.1.1",
+        project_version="0.1.2",
+        release_tag="v0.1.2-rc1",
     )
 
     csqt6_provider = ManifestGithub(

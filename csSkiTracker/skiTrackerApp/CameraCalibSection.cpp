@@ -13,7 +13,7 @@ CameraCalibSection::CameraCalibSection(const CameraNode &camera1, const CameraNo
                                        const Eigen::Vector2d &p3_xy, const Eigen::Isometry3d &T_p012,
                                        const std::vector<Eigen::Matrix3Xd> &skierPoints)
     : _cameras({camera1, camera2}), _camerasBck({camera1, camera2}), // need init
-      _view1Pose(PoseNode(view1Pose)), _pointXY(T_p012, p3_xy), _hasPointXY(true) {
+      _view1Pose(PoseNode(view1Pose)), _hasPointXY(true), _pointXY(T_p012, p3_xy) {
   assert(fixedPoints.cols() == 2);
 
   this->init(view2Poses, points, fixedPoints, skierPoints);

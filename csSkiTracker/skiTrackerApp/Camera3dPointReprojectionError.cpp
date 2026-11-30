@@ -63,7 +63,7 @@ void Camera3dPointReprojectionError::update(bool hessians) {
     Eigen::Matrix3d d_pcam_d_point = pose.pose().linear();
 
     // local points
-    Eigen::Matrix<double, 3, 6> d_pcam_d_g0 = csLie::se3JacobianLeftZeroPerturbationPointTransformation(pcam);
+    Eigen::Matrix<double, 3, 6> d_pcam_d_g0 = csLie::se3PointJacobianLeft(pcam);
 
     // z=1
     Eigen::Matrix<double, 2, 3> d_pz1_d_pcam;

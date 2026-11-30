@@ -467,7 +467,7 @@ void Visualizer::setFixCameraImgPoints(const Eigen::Matrix2Xf &measPoints, const
 }
 
 void Visualizer::setFixCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, const Eigen::Matrix3Xf &camPoints,
-                                         const Eigen::Matrix3Xf &worldPoints) {
+                                         const Eigen::Matrix3Xf &matchedWorldPoints) {
   Eigen::Matrix3Xf destPoints = T_C_wrt_W * camPoints;
   Eigen::Matrix3Xf destLines(3, 2 * destPoints.cols());
   Eigen::Matrix3Xf errLines(3, 2 * destPoints.cols());
@@ -476,7 +476,7 @@ void Visualizer::setFixCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, con
     destLines.col(2 * i + 1) = destPoints.col(i);
 
     errLines.col(2 * i) = destPoints.col(i);
-    errLines.col(2 * i + 1) = worldPoints.col(i);
+    errLines.col(2 * i + 1) = matchedWorldPoints.col(i);
   }
 
   this->fixCameraWorldPointsRenderer.setPoints(_T_ski_wrt_vis * destPoints);
@@ -485,7 +485,7 @@ void Visualizer::setFixCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, con
 }
 
 void Visualizer::setMovCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, const Eigen::Matrix3Xf &camPoints,
-                                         const Eigen::Matrix3Xf &worldPoints) {
+                                         const Eigen::Matrix3Xf &matchedWorldPoints) {
   Eigen::Matrix3Xf destPoints = T_C_wrt_W * camPoints;
   Eigen::Matrix3Xf destLines(3, 2 * destPoints.cols());
   Eigen::Matrix3Xf errLines(3, 2 * destPoints.cols());
@@ -494,7 +494,7 @@ void Visualizer::setMovCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, con
     destLines.col(2 * i + 1) = destPoints.col(i);
 
     errLines.col(2 * i) = destPoints.col(i);
-    errLines.col(2 * i + 1) = worldPoints.col(i);
+    errLines.col(2 * i + 1) = matchedWorldPoints.col(i);
   }
 
   this->movCameraWorldPointsRenderer.setPoints(_T_ski_wrt_vis * destPoints);

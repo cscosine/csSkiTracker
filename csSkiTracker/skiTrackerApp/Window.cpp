@@ -18,8 +18,8 @@
 #include <iostream>
 
 Window::Window(Problem &p, const CommandLineOptions &cmd, QWidget *parent)
-    : QMainWindow(parent), ui(new Ui::Window()), problem(p), vis(std::make_shared<Visualizer>()),
-      m_cameraController(std::make_shared<csVisOpenGL::OrbitCameraController>()), _initialized(false) {
+    : QMainWindow(parent), ui(new Ui::Window()), vis(std::make_shared<Visualizer>()),
+      m_cameraController(std::make_shared<csVisOpenGL::OrbitCameraController>()), problem(p), _initialized(false) {
   ui->setupUi(this);
 
   m_cameraController->setRadius(10);

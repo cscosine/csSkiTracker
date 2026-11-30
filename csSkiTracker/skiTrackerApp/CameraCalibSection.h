@@ -155,8 +155,8 @@ public:
       } else if (i.id() == 2) {
         return _view1Pose;
       } else {
-        int id = i.id() - 3;
-        if (id < _view2Poses.size()) {
+        int poseId = i.id() - 3;
+        if (poseId < _view2Poses.size()) {
           return _view2Poses[i.id() - 3];
         } else {
           // a point
@@ -200,8 +200,8 @@ public:
       } else if (i.id() == 2) {
         return _view1Pose;
       } else {
-        int id = i.id() - 3;
-        if (id < _view2Poses.size()) {
+        int poseId = i.id() - 3;
+        if (poseId < _view2Poses.size()) {
           return _view2Poses[i.id() - 3];
         } else {
           int id = i.id() - 3 - _view2Poses.size();

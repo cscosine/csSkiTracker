@@ -80,14 +80,14 @@ public:
                   std::shared_ptr<QOpenGLExtraFunctions> const &glExtraFunctions) override;
   void paintBackground(const csVisOpenGL::Camera &camera) override;
   void paint(const csVisOpenGL::Camera &camera) override;
-  void paintQt(const csVisOpenGL::Camera &camera, QPainter &painter);
+  void paintQt(const csVisOpenGL::Camera &camera, QPainter &painter) override;
 
   void setWorldPoints(const Eigen::Matrix3Xf &wp, const Eigen::Matrix3Xf &polesLines, const Eigen::ArrayXi &idxs);
 
   void setFixCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, const Eigen::Matrix3Xf &camPoints,
-                               const Eigen::Matrix3Xf &worldPoints);
+                               const Eigen::Matrix3Xf &matchedWorldPoints);
   void setMovCameraWorldPoints(const Eigen::Isometry3f &T_C_wrt_W, const Eigen::Matrix3Xf &camPoints,
-                               const Eigen::Matrix3Xf &worldPoints);
+                               const Eigen::Matrix3Xf &matchedWorldPoints);
   void setReconstructedPoints(const Eigen::Matrix3Xf &points);
   void setSkierModel(const SkierModel &model);
 
