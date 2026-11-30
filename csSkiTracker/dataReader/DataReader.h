@@ -43,8 +43,8 @@ class DataReader {
   static bool parseNameValuePair(const QString &input, const QString &name, int &v, QString &error);
   static bool parseName2ValuesPair(const QString &input, const QString &name, int &v1, int &v2, QString &error);
 
-  static bool readCalibSection(CalibPoints &cp, const QString &header, QFile &file, int &lineCount, QString &error,
-                               const Eigen::Matrix3Xd &allWorldPoints);
+  static bool readCalibSection(CalibPoints &cp, const QString &sectionHeader, QFile &file, int &lineCount,
+                               QString &error, const Eigen::Matrix3Xd &allWorldPoints);
 
   template <class T>
   static bool readMatrix(Eigen::Ref<Eigen::Matrix<T, Eigen::Dynamic, Eigen::Dynamic>> dest, QFile &file, int &lineCount,

@@ -122,15 +122,15 @@ bool DataReader::readMatrix(Eigen::Ref<Eigen::Matrix<T, Eigen::Dynamic, Eigen::D
   return true;
 }
 
-bool DataReader::readCalibSection(CalibPoints &cp, const QString &header, QFile &file, int &lineCount, QString &_error,
-                                  const Eigen::Matrix3Xd &allWorldPoints) {
+bool DataReader::readCalibSection(CalibPoints &cp, const QString &sectionHeader, QFile &file, int &lineCount,
+                                  QString &_error, const Eigen::Matrix3Xd &allWorldPoints) {
   int nCalib;
   bool ok = true;
   QString line;
   if (ok) {
     QString err;
     line = getLine(file, lineCount);
-    ok = parseNameValuePair(line, header, nCalib, err);
+    ok = parseNameValuePair(line, sectionHeader, nCalib, err);
     if (!ok) {
       _error = QString("line %1: %2").arg(lineCount).arg(err);
     } else {
