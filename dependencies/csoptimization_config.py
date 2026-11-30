@@ -76,7 +76,7 @@ def install_csoptimization_build_dependencies(
         git_repo="csfoundation",
         project_name="csfoundation",
         project_version="0.2.0",
-        release_tag="v0.2.0-rc1",
+        release_tag="v0.2.0",
     )
 
     third_party_base_libs_provider = ManifestGithub(
@@ -85,7 +85,7 @@ def install_csoptimization_build_dependencies(
         git_repo="third_party_base_libs",
         project_name="third_party_base_libs",
         project_version="0.1.2",
-        release_tag="v0.1.2-rc1",
+        release_tag="v0.1.2",
     )
 
     external_providers = [
