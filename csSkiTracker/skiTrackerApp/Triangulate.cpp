@@ -103,7 +103,6 @@ Eigen::Vector3d Triangulate::triangulateNonLinear(const ProjectionMatrix &P1, co
   optProb.structureReady();
 
   optProb.update(true);
-  double chi2 = optProb.hessian().chi2();
   csNelson::GaussNewton<typename csNelson::SolverTraits<csNelson::solverCholeskyDense>::Solver<
       typename SinglePointSection::Hessian::Traits>>
       gn;
@@ -114,12 +113,9 @@ Eigen::Vector3d Triangulate::triangulateNonLinear(const ProjectionMatrix &P1, co
   gn.settings().maxNumIt = 20;
   gn.settings().minNumIt = 3;
 
-  auto tc = gn.solve(optProb);
+  gn.solve(optProb);
 
   DEBUGME "--- triangulate ---" << std::endl << gn.stats().toString() << std::endl << std::endl;
-
-  optProb.update(true);
-  chi2 = optProb.hessian().chi2();
 
   return optProb.point();
 }

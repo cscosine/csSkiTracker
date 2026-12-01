@@ -429,7 +429,6 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.hipsMiddlePoints().cast<float>();
 
   colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::yellow.head<3>();
-  cstart = count;
 
   assert(count == nPoints);
 

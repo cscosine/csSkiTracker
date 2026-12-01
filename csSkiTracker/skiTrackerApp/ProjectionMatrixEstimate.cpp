@@ -89,9 +89,8 @@ void ProjectionMatrixEstimate::decomposeProjMatrix(const ProjectionMatrix &P, st
   double A0_cross_A2_norm = A0_cross_A2.norm();
   double A1_cross_A2_norm = A1_cross_A2.norm();
 
-  double cos_th = (A0_cross_A2).dot(A1_cross_A2) / (A0_cross_A2_norm * A1_cross_A2_norm);
-
   // skew not supported
+  // double cos_th = (A0_cross_A2).dot(A1_cross_A2) / (A0_cross_A2_norm * A1_cross_A2_norm);
   // camera.th = std::acos(cos_th);
   // double sin_th = std::sin(camera.th);
   // camera.setFxFy(rho2 * A0_cross_A2_norm * sin_th, rho2 * A1_cross_A2_norm * sin_th);
