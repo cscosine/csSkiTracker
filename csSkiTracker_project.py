@@ -10,6 +10,7 @@ from csorchestrator.application.factory.factory import (
 )
 from csorchestrator.application.recipes.checkout_build import (
     build_repos,
+    check_repos_quality,
     checkout_repos,
     create_and_upload_artifacts,
     create_and_upload_deployments,
@@ -115,6 +116,11 @@ def create_orchestrator() -> OptionalOrchestratorWithReport:
         build_config=build_config,
         archives_dir=deploy_archives_dir,
     )
+
+    # ----------------------------------------------------------------
+    # last: the quality checks of csCMake of the application itself (tidy: no tests, so no coverage or sanitize), in
+    # Ubuntu 24.04 x64 Clang (the project's .venv first: ./setup.sh)
+    check_repos_quality(orchestrator=o, base_target_dir=base_target_dir, check_self=True)
 
     # single return point
     if report.has_errors():

@@ -1142,3 +1142,50 @@ jobs:
       shell: python
       env:
         PYTHONPATH: ${{ github.workspace }}
+    - name: project .venv
+      run: |-
+        ./setup.sh
+      id: cs_project_venv
+      if: (matrix.os == 'linux' && matrix.os_version == 'ubuntu24.04' && matrix.architecture == 'x64' && matrix.architecture_variant == 'generic' && matrix.compiler == 'clang' && matrix.compiler_version == 'default' && matrix.generator == 'ninjamulticonfig')
+      shell: bash
+    - name: csSkiTracker quality checks
+      run: |-
+        import os
+        import sys
+        from pathlib import Path
+        from typing import cast
+
+        from csorchestratorsdk.portable.quality_checks import run_quality_checks
+
+        source_dir = Path('.')
+        name = 'csSkiTracker'
+        variant = 'csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}'
+        reports_dir = Path('_csw/quality-reports')
+
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        errors_list = run_quality_checks(
+            source_dir=Path(source_dir),
+            name=name,
+            variant=variant,
+            project_dir=Path.cwd(),
+            reports_dir=Path(reports_dir),
+            summary_file=Path(summary) if summary else None,
+        )
+
+        if len(errors_list) > 0:
+            for e in errors_list:
+                print(e)
+            sys.exit("ERROR: quality checks")
+      if: '!cancelled() && steps.cs_project_venv.outcome == ''success'''
+      shell: python
+      env:
+        PYTHONPATH: ${{ github.workspace }}
+    - name: 'csSkiTracker quality checks: coverage report'
+      if: '!cancelled() && steps.cs_project_venv.outcome == ''success'''
+      uses: actions/upload-artifact@v7
+      with:
+        name: csSkiTracker-0.1.3-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}-csSkiTracker-coverage
+        path: |-
+          _csw/quality-reports/csSkiTracker-coverage
+        overwrite: true
+        if-no-files-found: ignore
