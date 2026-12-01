@@ -25,10 +25,10 @@
     "manifest_version": "1.0",
     "output_bundle_file_name": "csfoundation-0.3.0-bundle.tar.gz",
     "packages": [
-      "csCore",
       "csCamera",
       "csVisOpenGL",
-      "csLie"
+      "csLie",
+      "csCore"
     ],
     "project_name": "csfoundation",
     "project_version": "0.3.0",
