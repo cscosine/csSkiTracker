@@ -41,14 +41,14 @@ jobs:
         )
 
         input_folder_base = Path('.')
-        input_manifest_path_variant = [(Path('csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja'), (Path('csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2022/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2022.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvc-default-msvc2022'), (Path('csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2026/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2026.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvc-default-msvc2026'), (Path('csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvcclang-default-msvc2022/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvcclang-default-msvc2022.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvcclang-default-msvc2022'), (Path('csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvcclang-default-msvc2026/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvcclang-default-msvc2026.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvcclang-default-msvc2026'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja'), (Path('csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja'), (Path('csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-xcode/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-xcode.csOrchestratorManifest'), 'csv1-macos-macos15-arm64-generic-appleclang-default-xcode'), (Path('csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig/csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-xcode/csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-xcode.csOrchestratorManifest'), 'csv1-macos-macos26-arm64-generic-appleclang-default-xcode')]
-        output_manifest_filename = Path('csSkiTracker-0.1.4.csOrchestratorManifest')
+        input_manifest_path_variant = [(Path('csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja/csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja/csSkiTracker-0.1.5-csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja/csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja/csSkiTracker-0.1.5-csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja'), (Path('csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvc-default-msvc2022/csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvc-default-msvc2022.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvc-default-msvc2022'), (Path('csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvc-default-msvc2026/csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvc-default-msvc2026.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvc-default-msvc2026'), (Path('csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvcclang-default-msvc2022/csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvcclang-default-msvc2022.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvcclang-default-msvc2022'), (Path('csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvcclang-default-msvc2026/csSkiTracker-0.1.5-csv1-windows-v10-x64-generic-msvcclang-default-msvc2026.csOrchestratorManifest'), 'csv1-windows-v10-x64-generic-msvcclang-default-msvc2026'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja/csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja'), (Path('csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja/csSkiTracker-0.1.5-csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja.csOrchestratorManifest'), 'csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja'), (Path('csSkiTracker-0.1.5-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-macos-macos15-arm64-generic-appleclang-default-xcode/csSkiTracker-0.1.5-csv1-macos-macos15-arm64-generic-appleclang-default-xcode.csOrchestratorManifest'), 'csv1-macos-macos15-arm64-generic-appleclang-default-xcode'), (Path('csSkiTracker-0.1.5-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig/csSkiTracker-0.1.5-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig.csOrchestratorManifest'), 'csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig'), (Path('csSkiTracker-0.1.5-csv1-macos-macos26-arm64-generic-appleclang-default-xcode/csSkiTracker-0.1.5-csv1-macos-macos26-arm64-generic-appleclang-default-xcode.csOrchestratorManifest'), 'csv1-macos-macos26-arm64-generic-appleclang-default-xcode')]
+        output_manifest_filename = Path('csSkiTracker-0.1.5.csOrchestratorManifest')
         project_name = 'csSkiTracker'
-        project_version = '0.1.4'
+        project_version = '0.1.5'
         base_path_additional_files = Path(os.environ["GITHUB_WORKSPACE"])
         list_additional_files = []
         output_folder_additional_files = Path(os.environ["GITHUB_WORKSPACE"]) / Path('generated-for-release')
-        output_bundle_file_name = Path('csSkiTracker-0.1.4-bundle.tar.gz')
+        output_bundle_file_name = Path('csSkiTracker-0.1.5-bundle.tar.gz')
         repo_publish_config_dict = {}
         header_only_variants_sources = {'csv1-linux': 'csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig', 'csv1-windows': 'csv1-windows-v10-x64-generic-msvc-default-msvc2022', 'csv1-macos': 'csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig'}
         dependencies = {}
@@ -82,9 +82,9 @@ jobs:
     - name: Upload manifest as artifacts
       uses: actions/upload-artifact@v7
       with:
-        name: csSkiTracker-0.1.4.csOrchestratorManifest
+        name: csSkiTracker-0.1.5.csOrchestratorManifest
         path: |-
-          generated-for-release/csSkiTracker-0.1.4.csOrchestratorManifest
+          generated-for-release/csSkiTracker-0.1.5.csOrchestratorManifest
         overwrite: true
     - name: Create GitHub Release
       uses: softprops/action-gh-release@v3
@@ -92,7 +92,7 @@ jobs:
         files: |-
           artifacts/**/*.tar.gz
           artifacts/**/*.zip
-          generated-for-release/csSkiTracker-0.1.4.csOrchestratorManifest
+          generated-for-release/csSkiTracker-0.1.5.csOrchestratorManifest
         prerelease: ${{ contains(github.ref_name, '-rc') }}
       if: ${{ github.ref_type == 'tag' }}
   orchestrator-matrix:
@@ -950,8 +950,8 @@ jobs:
         install_subdir = Path('csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}')
         variant_string = 'csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}'
         project_name = 'csSkiTracker'
-        project_version = '0.1.4'
-        output_file = Path('_csw/install/csSkiTracker-0.1.4-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}.csOrchestratorManifest')
+        project_version = '0.1.5'
+        output_file = Path('_csw/install/csSkiTracker-0.1.5-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}.csOrchestratorManifest')
 
         errors_list = get_package_versions_and_write_single_variant_manifest(
             repos_config_file_list=repos_config_file_list,
@@ -982,8 +982,8 @@ jobs:
             load_release_manifest_single_variant_and_prepare_archive,
         )
 
-        input_full_path = Path('_csw/install/csSkiTracker-0.1.4-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}.csOrchestratorManifest')
-        project_name_and_version = 'csSkiTracker-0.1.4'
+        input_full_path = Path('_csw/install/csSkiTracker-0.1.5-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}.csOrchestratorManifest')
+        project_name_and_version = 'csSkiTracker-0.1.5'
         context_os_architecture_compiler_generator_string = 'csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}'
         input_base_dir = Path('_csw/install')
 
@@ -1004,7 +1004,7 @@ jobs:
     - name: Upload Artifacts
       uses: actions/upload-artifact@v7
       with:
-        name: csSkiTracker-0.1.4-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}
+        name: csSkiTracker-0.1.5-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}
         path: |-
           _csw/install/*.tar.gz
           _csw/install/*.csOrchestratorManifest
@@ -1020,7 +1020,7 @@ jobs:
         build_dir = Path('_csw/build/csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}')
         build_config = 'debug-release-relWithDebInfo-paranoid'
         project_name = 'csSkiTracker'
-        project_name_and_version = 'csSkiTracker-0.1.4'
+        project_name_and_version = 'csSkiTracker-0.1.5'
         variant = 'csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}'
         output_dir = Path('_csw/deploy-archives')
 
@@ -1043,7 +1043,7 @@ jobs:
     - name: 'Create Deployment Archives: upload'
       uses: actions/upload-artifact@v7
       with:
-        name: csSkiTracker-0.1.4-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}-deployments
+        name: csSkiTracker-0.1.5-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}-deployments
         path: |-
           _csw/deploy-archives/*.tar.gz
           _csw/deploy-archives/*.zip
@@ -1103,7 +1103,7 @@ jobs:
         deployment = 'app'
         archives_dir = Path('_csw/deploy-archives')
         project_name = 'csSkiTracker'
-        project_name_and_version = 'csSkiTracker-0.1.4'
+        project_name_and_version = 'csSkiTracker-0.1.5'
         variant = 'csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}'
         commands = {'linux': ['sh', '-c', 'if command -v xvfb-run >/dev/null; then exec xvfb-run -a "$@"; else exec "$@"; fi', 'sh', '{folder}/bin/skiTrackerApp', '--smoke', '{folder}/data/frame_data_bolshunov.std'], 'windows': ['{folder}/bin/skiTrackerApp.exe', '--smoke', '{folder}/data/frame_data_bolshunov.std'], 'macos': ['{folder}/bin/skiTrackerApp', '--smoke', '{folder}/data/frame_data_bolshunov.std']}
         clean_environment = True
@@ -1184,7 +1184,7 @@ jobs:
       if: '!cancelled() && steps.cs_project_venv.outcome == ''success'''
       uses: actions/upload-artifact@v7
       with:
-        name: csSkiTracker-0.1.4-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}-csSkiTracker-coverage
+        name: csSkiTracker-0.1.5-csv1-${{ matrix.os }}-${{ matrix.os_version }}-${{ matrix.architecture }}-${{ matrix.architecture_variant }}-${{ matrix.compiler }}-${{ matrix.compiler_version }}-${{ matrix.generator }}-csSkiTracker-coverage
         path: |-
           _csw/quality-reports/csSkiTracker-coverage
         overwrite: true
