@@ -45,6 +45,8 @@ def create_orchestrator() -> OptionalOrchestratorWithReport:
     build_config = BuildConfig.DEBUG_RELEASE_RELWITHDEBINFO_PARANOID
     cscmake_version = "1.3.0"
 
+    # the release version, here and below: also pyproject.toml, CMakeLists.txt and the download links of README.md
+    # (releases/download/vX.Y.Z/csSkiTracker-X.Y.Z-...), in the same commit
     o = create_orchestrator_factory_all_supported_cases(
         name="csSkiTracker",
         version="0.1.4",
