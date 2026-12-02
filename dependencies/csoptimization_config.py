@@ -75,8 +75,8 @@ def install_csoptimization_build_dependencies(
         org="cscosine",
         git_repo="csfoundation",
         project_name="csfoundation",
-        project_version="0.3.0",
-        release_tag="v0.3.0",
+        project_version="0.4.0",
+        release_tag="v0.4.0",
     )
 
     third_party_base_libs_provider = ManifestGithub(

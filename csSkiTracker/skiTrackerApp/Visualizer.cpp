@@ -34,61 +34,61 @@ void Visualizer::initialize(csVisOpenGL::ShaderFactory &shaderFactory,
   worldPointsRenderer.initialize(shaderFactory, glExtraFunctions);
   worldPointsRenderer.setPointSize(3);
   worldPointsRenderer.setSmoothPoints(true);
-  worldPointsRenderer.setUniformColor(csVisOpenGL::Color::deepOrange);
+  worldPointsRenderer.setUniformColor(csVisOpenGL::Color::kDeepOrange);
   worldPointsRenderer.setPoints(Eigen::Matrix3Xf());
 
   fixCameraWorldPointsRenderer.initialize(shaderFactory, glExtraFunctions);
   fixCameraWorldPointsRenderer.setPointSize(3);
   fixCameraWorldPointsRenderer.setSmoothPoints(true);
-  fixCameraWorldPointsRenderer.setUniformColor(csVisOpenGL::ColorLight::red);
+  fixCameraWorldPointsRenderer.setUniformColor(csVisOpenGL::ColorLight::kRed);
   fixCameraWorldPointsRenderer.setPoints(Eigen::Matrix3Xf());
 
   fixCameraWorldLinesRenderer.initialize(shaderFactory, glExtraFunctions);
   fixCameraWorldLinesRenderer.setLineWidth(2);
-  fixCameraWorldLinesRenderer.setUniformColor(csVisOpenGL::ColorDark::lime);
+  fixCameraWorldLinesRenderer.setUniformColor(csVisOpenGL::ColorDark::kLime);
   fixCameraWorldLinesRenderer.setLines(Eigen::Matrix3Xf());
 
   fixCameraWorldErrRenderer.initialize(shaderFactory, glExtraFunctions);
   fixCameraWorldErrRenderer.setLineWidth(4);
-  fixCameraWorldErrRenderer.setUniformColor(csVisOpenGL::ColorDark::red);
+  fixCameraWorldErrRenderer.setUniformColor(csVisOpenGL::ColorDark::kRed);
   fixCameraWorldErrRenderer.setLines(Eigen::Matrix3Xf());
 
   movCameraWorldPointsRenderer.initialize(shaderFactory, glExtraFunctions);
   movCameraWorldPointsRenderer.setPointSize(3);
   movCameraWorldPointsRenderer.setSmoothPoints(true);
-  movCameraWorldPointsRenderer.setUniformColor(csVisOpenGL::ColorLight::red);
+  movCameraWorldPointsRenderer.setUniformColor(csVisOpenGL::ColorLight::kRed);
   movCameraWorldPointsRenderer.setPoints(Eigen::Matrix3Xf());
 
   movCameraWorldLinesRenderer.initialize(shaderFactory, glExtraFunctions);
   movCameraWorldLinesRenderer.setLineWidth(2);
-  movCameraWorldLinesRenderer.setUniformColor(csVisOpenGL::ColorDark::lime);
+  movCameraWorldLinesRenderer.setUniformColor(csVisOpenGL::ColorDark::kLime);
   movCameraWorldLinesRenderer.setLines(Eigen::Matrix3Xf());
 
   movCameraWorldErrRenderer.initialize(shaderFactory, glExtraFunctions);
   movCameraWorldErrRenderer.setLineWidth(4);
-  movCameraWorldErrRenderer.setUniformColor(csVisOpenGL::ColorDark::red);
+  movCameraWorldErrRenderer.setUniformColor(csVisOpenGL::ColorDark::kRed);
   movCameraWorldErrRenderer.setLines(Eigen::Matrix3Xf());
 
   reconstructedPointsRenderer.initialize(shaderFactory, glExtraFunctions);
   reconstructedPointsRenderer.setPointSize(3);
   reconstructedPointsRenderer.setSmoothPoints(true);
-  reconstructedPointsRenderer.setUniformColor(csVisOpenGL::Color::blue);
+  reconstructedPointsRenderer.setUniformColor(csVisOpenGL::Color::kBlue);
   reconstructedPointsRenderer.setPoints(Eigen::Matrix3Xf());
 
   skierModelRenderer.initialize(shaderFactory, glExtraFunctions);
   skierModelRenderer.setLineWidth(3);
-  skierModelRenderer.setUniformColor(csVisOpenGL::Color::white);
+  skierModelRenderer.setUniformColor(csVisOpenGL::Color::kWhite);
   skierModelRenderer.setLines(Eigen::Matrix3Xf(), Eigen::Matrix3Xf());
 
   skierPoseRenderer.initialize(shaderFactory, glExtraFunctions);
   skierPoseRenderer.setLineWidth(3);
 
   skierHeadRenderer.initialize(shaderFactory, glExtraFunctions);
-  skierHeadRenderer.setUniformColor(csVisOpenGL::Color::pink);
+  skierHeadRenderer.setUniformColor(csVisOpenGL::Color::kPink);
 
   polesLineRenderer.initialize(shaderFactory, glExtraFunctions);
   polesLineRenderer.setLineWidth(2);
-  polesLineRenderer.setUniformColor(csVisOpenGL::Color::orange);
+  polesLineRenderer.setUniformColor(csVisOpenGL::Color::kOrange);
   polesLineRenderer.setLines(Eigen::Matrix3Xf());
 
   axes.initialize(shaderFactory, glExtraFunctions);
@@ -96,13 +96,13 @@ void Visualizer::initialize(csVisOpenGL::ShaderFactory &shaderFactory,
   grid.initialize(shaderFactory, glExtraFunctions);
 
   cameraFixed.initialize(shaderFactory, glExtraFunctions);
-  cameraFixed.setUniformColor(csVisOpenGL::Color::red);
+  cameraFixed.setUniformColor(csVisOpenGL::Color::kRed);
 
   cameraMoving.initialize(shaderFactory, glExtraFunctions);
-  cameraMoving.setUniformColor(csVisOpenGL::Color::blue);
+  cameraMoving.setUniformColor(csVisOpenGL::Color::kBlue);
 
   camerasMoving.initialize(shaderFactory, glExtraFunctions);
-  camerasMoving.setUniformColor(csVisOpenGL::Color::green);
+  camerasMoving.setUniformColor(csVisOpenGL::Color::kGreen);
 
   camerasMovingAxes.initialize(shaderFactory, glExtraFunctions);
   cameraFixedAxis.initialize(shaderFactory, glExtraFunctions);
@@ -320,7 +320,7 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightAnkle).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightFootHead).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::red.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kRed.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightAnkle).cast<float>();
@@ -329,13 +329,13 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightKnee).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightHip).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::amber.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kAmber.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightHip).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightShoulder).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::yellow.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kYellow.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightShoulder).cast<float>();
@@ -344,19 +344,19 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightElbow).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightHand).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::cyan.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kCyan.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightHand).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightPoleTip).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::green.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kGreen.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightSkiHead).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightSkiTail).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::orange.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kOrange.head<3>();
   cstart = count;
 
   //-------------------------------------------------------------
@@ -369,7 +369,7 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftAnkle).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftFootHead).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::red.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kRed.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftAnkle).cast<float>();
@@ -378,13 +378,13 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftKnee).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftHip).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::amber.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kAmber.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftHip).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftShoulder).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::yellow.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kYellow.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftShoulder).cast<float>();
@@ -393,19 +393,19 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftElbow).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftHand).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::cyan.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kCyan.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftHand).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftPoleTip).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::green.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kGreen.head<3>();
   cstart = count;
 
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftSkiHead).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftSkiTail).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::orange.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kOrange.head<3>();
   cstart = count;
 
   //-------------------------------------------------------------
@@ -415,20 +415,20 @@ void Visualizer::setSkierModel(const SkierModel &model) {
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::RightShoulder).cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::LeftShoulder).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::yellow.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kYellow.head<3>();
   cstart = count;
 
   //-------------------------------------------------------------
   lines.col(count++) = model.shouldersMiddlePoints().cast<float>();
   lines.col(count++) = model.bodyPoint(SkierModel::Labels::Head).cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::pink.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kPink.head<3>();
   cstart = count;
 
   lines.col(count++) = model.shouldersMiddlePoints().cast<float>();
   lines.col(count++) = model.hipsMiddlePoints().cast<float>();
 
-  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::yellow.head<3>();
+  colors.middleCols(cstart, count - cstart).colwise() = csVisOpenGL::Color::kYellow.head<3>();
 
   assert(count == nPoints);
 
