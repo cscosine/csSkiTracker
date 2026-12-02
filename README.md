@@ -84,7 +84,8 @@ Every day:
 
 ## Download
 
-The latest release, ready to run: extract the archive, then run `bin/skiTrackerApp` (`bin\skiTrackerApp.exe` on Windows).
+Release v0.1.4, ready to run: extract the archive, then run `bin/skiTrackerApp` (`bin\skiTrackerApp.exe` on Windows).
+Every release: [Releases](https://github.com/cscosine/csSkiTracker/releases).
 
 ### Default release
 
@@ -92,11 +93,11 @@ Built with MSVC 2022 (Windows), gcc (Ubuntu), Apple Clang with Ninja Multi-Confi
 
 | Platform | Download |
 |---|---|
-| Windows 10 / 11 | [x64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-windows-v10-x64-generic-msvc-default-msvc2022-app-Release.zip) |
-| Ubuntu 22.04 | [x64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) · [arm64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) |
-| Ubuntu 24.04 | [x64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) · [arm64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) |
-| Ubuntu 26.04 | [x64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) · [arm64](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) |
-| macOS 14.4 or newer | [Apple Silicon](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) |
+| Windows 10 / 11 | [x64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2022-app-Release.zip) |
+| Ubuntu 22.04 | [x64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) · [arm64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) |
+| Ubuntu 24.04 | [x64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) · [arm64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) |
+| Ubuntu 26.04 | [x64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) · [arm64](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) |
+| macOS 14.4 or newer | [Apple Silicon](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) |
 
 Linux: the archive lists the system packages the application needs in `system-requirements.txt` (one `apt install`
 line).
@@ -115,22 +116,22 @@ equivalent.
 
 | Windows x64 | MSVC | clang-cl |
 |---|---|---|
-| Visual Studio 2022 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-windows-v10-x64-generic-msvc-default-msvc2022-app-Release.zip) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-windows-v10-x64-generic-msvcclang-default-msvc2022-app-Release.zip) |
-| Visual Studio 2026 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-windows-v10-x64-generic-msvc-default-msvc2026-app-Release.zip) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-windows-v10-x64-generic-msvcclang-default-msvc2026-app-Release.zip) |
+| Visual Studio 2022 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2022-app-Release.zip) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvcclang-default-msvc2022-app-Release.zip) |
+| Visual Studio 2026 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvc-default-msvc2026-app-Release.zip) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-windows-v10-x64-generic-msvcclang-default-msvc2026-app-Release.zip) |
 
 | Ubuntu | gcc | clang |
 |---|---|---|
-| 22.04 x64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig-app-Release.tar.gz) |
-| 22.04 arm64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja-app-Release.tar.gz) |
-| 24.04 x64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig-app-Release.tar.gz) |
-| 24.04 arm64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja-app-Release.tar.gz) |
-| 26.04 x64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig-app-Release.tar.gz) |
-| 26.04 arm64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja-app-Release.tar.gz) |
+| 22.04 x64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-x64-generic-clang-default-ninjamulticonfig-app-Release.tar.gz) |
+| 22.04 arm64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu22.04-arm64-generic-clang-default-ninja-app-Release.tar.gz) |
+| 24.04 x64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-x64-generic-clang-default-ninjamulticonfig-app-Release.tar.gz) |
+| 24.04 arm64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu24.04-arm64-generic-clang-default-ninja-app-Release.tar.gz) |
+| 26.04 x64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-gcc-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-x64-generic-clang-default-ninjamulticonfig-app-Release.tar.gz) |
+| 26.04 arm64 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-gcc-default-ninja-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-linux-ubuntu26.04-arm64-generic-clang-default-ninja-app-Release.tar.gz) |
 
 | macOS arm64 (runs from 14.4) | Ninja Multi-Config | Xcode |
 |---|---|---|
-| built on macOS 15 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-macos-macos15-arm64-generic-appleclang-default-xcode-app-Release.tar.gz) |
-| built on macOS 26 | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/latest/download/csSkiTracker-0.1.0-csv1-macos-macos26-arm64-generic-appleclang-default-xcode-app-Release.tar.gz) |
+| built on macOS 15 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-xcode-app-Release.tar.gz) |
+| built on macOS 26 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-xcode-app-Release.tar.gz) |
 
 ## Licenses
 
