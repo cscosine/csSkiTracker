@@ -133,6 +133,34 @@ equivalent.
 | built on macOS 15 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos15-arm64-generic-appleclang-default-xcode-app-Release.tar.gz) |
 | built on macOS 26 | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-ninjamulticonfig-app-Release.tar.gz) | [⬇](https://github.com/cscosine/csSkiTracker/releases/download/v0.1.4/csSkiTracker-0.1.4-csv1-macos-macos26-arm64-generic-appleclang-default-xcode-app-Release.tar.gz) |
 
+## Building
+
+The recipe, [`csSkiTracker_project.py`](csSkiTracker_project.py), is written with csorchestrator 1.0; the GitHub workflow
+([`.github/workflows/csSkiTracker.yml`](.github/workflows/csSkiTracker.yml)) is generated from it.
+
+```bash
+csorchestrator --recipe csSkiTracker_project.py describe         # what each step does
+csorchestrator --recipe csSkiTracker_project.py run              # the variants of this machine (--variant gcc: one compiler)
+csorchestrator --recipe csSkiTracker_project.py run -p smoke     # start the deployment, extracted from its archive
+csorchestrator --recipe csSkiTracker_project.py generate github  # the workflow, after a change of the recipe
+```
+
+The libraries come prebuilt from the releases of third_party_base_libs, csfoundation, csoptimization
+and csqt6. A run stops first, with the command to install them, when packages of Ubuntu are missing.
+
+The version is in `pyproject.toml` and, the same, in `CMakeLists.txt`. The tag `v<version>-rc1` builds every variant and
+publishes a pre-release; `v<version>`, on the same commit, publishes the files of the last candidate as the final release.
+
+## Smoke run
+
+```bash
+<deployment>/bin/skiTrackerApp --smoke <deployment>/data/frame_data_bolshunov.std
+```
+
+Starts the application on the data file and, after a while, checks that every OpenGL view got its OpenGL context: prints
+`smoke: ok, ...` with the version of OpenGL and ends with exit code 0, else 1. CI runs it on the deployment extracted from
+its archive, and wants OpenGL 4.1 or later.
+
 ## Licenses
 
 csSkiTracker is released under the [MIT License](LICENSE). The deployments of the releases also contain, or are built with:
@@ -140,17 +168,12 @@ csSkiTracker is released under the [MIT License](LICENSE). The deployments of th
 - **Qt 6.12** ([source](https://download.qt.io/official_releases/qt/6.12/), built by
   [csqt6](https://github.com/cscosine/csqt6) without the GPL-only modules): [LGPL v3](https://www.gnu.org/licenses/lgpl-3.0.html),
   as separate shared libraries that can be replaced.
-- **OpenCV 5** ([fork](https://github.com/cscosine/opencv), built by [csopencvcpu](https://github.com/cscosine/csopencvcpu)):
-  [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0); on Windows its libraries include libjpeg-turbo (this
-  software is based in part on the work of the Independent JPEG Group), libpng, libtiff, OpenJPEG, libwebp and zlib,
-  under their permissive licenses.
 - **Eigen** ([source](https://gitlab.com/libeigen/eigen)): [MPL 2.0](https://www.mozilla.org/MPL/2.0/), unmodified, header-only.
 - The libraries of [csfoundation](https://github.com/cscosine/csfoundation) and the third-party libraries of
   [third_party_base_libs](https://github.com/cscosine/third_party_base_libs) (fmt, cpptrace, libassert, magic_enum,
   ...: MIT and similar permissive licenses).
 - Windows: the Visual C++ runtime DLLs, redistributed under the Microsoft Visual Studio redistribution terms.
-- Linux: the system libraries listed in `system-requirements.txt` (installed from Ubuntu, not shipped), among them
-  FFmpeg, used by OpenCV to read videos.
+- Linux: the system libraries listed in `system-requirements.txt` (installed from Ubuntu, not shipped).
 
 The archives do not include the license texts of these components yet; a `licenses/` folder in every deployment is
 planned.

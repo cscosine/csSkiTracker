@@ -6,7 +6,7 @@ cs_add_executable(csSkiTracker::skiTrackerApp ALIAS skiTrackerApp)
 cs_find_package(skiTrackerApp PUBLIC Eigen3 REQUIRED CONFIG)
 cs_find_package(skiTrackerApp PUBLIC Qt6 COMPONENTS Core Widgets REQUIRED CONFIG)
 cs_find_package(skiTrackerApp PUBLIC csVisOpenGL REQUIRED COMPONENTS csVisOpenGL renderers painters CONFIG)
-cs_find_package(skiTrackerApp PUBLIC tclap REQUIRED CONFIG)
+cs_find_package(skiTrackerApp PUBLIC CLI11 REQUIRED CONFIG)
 cs_find_package(skiTrackerApp PUBLIC csNelson REQUIRED COMPONENTS csNelson CONFIG)
 cs_find_package(skiTrackerApp PUBLIC csCamera REQUIRED COMPONENTS csCamera CONFIG)
 cs_find_package(skiTrackerApp PUBLIC csLie REQUIRED COMPONENTS csLie CONFIG)
@@ -63,7 +63,7 @@ cs_target_link_libraries(
     csCamera::csCamera
     csLie::csLie
     csNelson::csNelson
-    tclap::tclap
+    CLI11::CLI11
 )
 
 cs_install_target(skiTrackerApp COMPONENT skiTrackerApp DEFAULT)
