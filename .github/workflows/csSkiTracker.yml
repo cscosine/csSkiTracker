@@ -388,13 +388,13 @@ jobs:
           path: _csw/release/csSkiTracker-0.1.5
       - name: Name it as its tag
         shell: bash
-        run: "csorchestrator-ci stamp --release _csw/release/csSkiTracker-0.1.5 --version '${{ needs.tag.outputs.version }}' --out _csw/release/candidate"
+        run: "csorchestrator-ci stamp --release _csw/release/csSkiTracker-0.1.5 --version '${{ needs.tag.outputs.version }}' --out _csw/release/candidate --repository '${{ github.server_url }}/${{ github.repository }}' --notes _csw/release/notes.md"
       - name: Publish the GitHub release
         shell: bash
         env:
           GH_TOKEN: "${{ github.token }}"
           GH_REPO: "${{ github.repository }}"
-        run: "gh release create 'v${{ needs.tag.outputs.version }}' --verify-tag --title 'csSkiTracker ${{ needs.tag.outputs.version }}' --notes '' --prerelease _csw/release/candidate/*"
+        run: "gh release create 'v${{ needs.tag.outputs.version }}' --verify-tag --title 'csSkiTracker ${{ needs.tag.outputs.version }}' --notes-file _csw/release/notes.md --prerelease _csw/release/candidate/*"
   promote:
     name: Promote the release candidate
     needs:
@@ -413,10 +413,10 @@ jobs:
         run: "python -m pip install 'csorchestrator @ git+https://github.com/cscosine/csorchestrator.git@next'"
       - name: Promote the last release candidate
         shell: bash
-        run: "csorchestrator-ci promote --project csSkiTracker --version 0.1.5 --repository '${{ github.server_url }}/${{ github.repository }}' --out _csw/release/csSkiTracker-0.1.5"
+        run: "csorchestrator-ci promote --project csSkiTracker --version 0.1.5 --repository '${{ github.server_url }}/${{ github.repository }}' --out _csw/release/csSkiTracker-0.1.5 --notes _csw/release/notes.md"
       - name: Publish the GitHub release
         shell: bash
         env:
           GH_TOKEN: "${{ github.token }}"
           GH_REPO: "${{ github.repository }}"
-        run: "gh release create v0.1.5 --verify-tag --title 'csSkiTracker 0.1.5' --notes '' _csw/release/csSkiTracker-0.1.5/*"
+        run: "gh release create v0.1.5 --verify-tag --title 'csSkiTracker 0.1.5' --notes-file _csw/release/notes.md _csw/release/csSkiTracker-0.1.5/*"
