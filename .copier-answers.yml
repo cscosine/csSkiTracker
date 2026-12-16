@@ -6,7 +6,7 @@ claude_plugins:
 - csorchestrator
 - csfoundation
 - csoptimization
-csorchestrator_version: next
+csorchestrator_version: v1.0.0-rc1
 description: Ski tracking application
 kind: project
 project_name: csSkiTracker

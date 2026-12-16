@@ -2,20 +2,27 @@
 """csSkiTracker on csorchestrator 1.0: the application built for every platform against the releases of the libraries,
 and its deployment, ready to run.
 
-    csorchestrator --recipe csSkiTracker_project.py describe
-    csorchestrator --recipe csSkiTracker_project.py run
-    csorchestrator --recipe csSkiTracker_project.py generate github
+    csorchestrator describe
+    csorchestrator run
+    csorchestrator generate github
 """
 
 import tomllib
 from pathlib import Path
 
-from csorchestrator.api.project import Project, standard_profiles
-from csorchestrator.api.recipe import Recipe
-from csorchestrator.backends.github_workflow import FromGit, Triggers
-from csorchestrator.domain.quality import Check
-from csorchestrator.toolbox import cscmake, smoke
-from csorchestrator.toolbox.cscmake import DEBUG, PARANOID, REL_WITH_DEB_INFO, RELEASE, CsCMake
+from csorchestrator.api import (
+    DEBUG,
+    PARANOID,
+    REL_WITH_DEB_INFO,
+    RELEASE,
+    Check,
+    CsCMake,
+    Project,
+    Recipe,
+    Triggers,
+    cscmake,
+    smoke,
+)
 
 VERSION = tomllib.loads((Path(__file__).parent / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
 """The version of the release, the final one: the project's (``pyproject.toml``; the same in ``CMakeLists.txt``)."""
@@ -47,8 +54,6 @@ def create_recipe() -> Recipe:
         assessor=smoke.opengl(4, 1),
     )
     return p.recipe(
-        profiles=standard_profiles(),
         # Monday 06:10 CET: the last of the build train
         triggers=Triggers(branches=("main",), schedule="10 5 * * 1"),
-        csorchestrator=FromGit("next"),
     )
