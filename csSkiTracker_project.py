@@ -26,7 +26,7 @@ from csorchestrator.api import (
 
 VERSION = tomllib.loads((Path(__file__).parent / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
 """The version of the release, the final one: the project's (``pyproject.toml``; the same in ``CMakeLists.txt``)."""
-CSCMAKE_REF = "v1.4.0-rc3"
+CSCMAKE_REF = "v1.4.0"
 """The first csCMake with csCMake in ``<workspace>/src/csCMake`` (its layout ``standalone`` too)."""
 CONFIGURATIONS = (DEBUG, RELEASE, REL_WITH_DEB_INFO, PARANOID)
 
