@@ -78,7 +78,7 @@ The recipe, [`csSkiTracker_project.py`](csSkiTracker_project.py), is written wit
 
 ```bash
 csorchestrator --recipe csSkiTracker_project.py describe         # what each step does
-csorchestrator --recipe csSkiTracker_project.py run              # the variants of this machine (--variant gcc: one compiler)
+csorchestrator --recipe csSkiTracker_project.py run              # the variants of this machine (--compiler gcc: one compiler)
 csorchestrator --recipe csSkiTracker_project.py run -p smoke     # start the deployment, extracted from its archive
 csorchestrator --recipe csSkiTracker_project.py generate github  # the workflow, after a change of the recipe
 ```
