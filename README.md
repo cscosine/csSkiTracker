@@ -118,5 +118,5 @@ csSkiTracker is released under the [MIT License](LICENSE). The deployments of th
 - Windows: the Visual C++ runtime DLLs, redistributed under the Microsoft Visual Studio redistribution terms.
 - Linux: the system libraries that `install-system-packages.sh` installs from Ubuntu (not shipped).
 
-The archives do not include the license texts of these components yet; a `licenses/` folder in every deployment is
-planned.
+Every deployment has a `licenses/` folder ([licenses/](licenses/)) with the notices and the license texts;
+[licenses/THIRD-PARTY-NOTICES.md](licenses/THIRD-PARTY-NOTICES.md) is the list. When a dependency changes, update it.

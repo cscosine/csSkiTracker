@@ -74,3 +74,23 @@ cs_install_target(skiTrackerApp COMPONENT skiTrackerApp DEFAULT)
 cs_deployment(app TARGETS skiTrackerApp)
 cs_deployment(app FILES "${CMAKE_CURRENT_LIST_DIR}/../../datasets/sample_data.std" DESTINATION data)
 cs_deployment_qt_gui(app OFFSCREEN)
+
+# licenses/ of the deployment: the license of csSkiTracker, the notices and license texts of what it contains
+# (licenses/THIRD-PARTY-NOTICES.md)
+set(licenses_dir "${CMAKE_CURRENT_LIST_DIR}/../../licenses")
+cs_deployment(
+  app
+  FILES
+    "${CMAKE_CURRENT_LIST_DIR}/../../LICENSE"
+    "${licenses_dir}/THIRD-PARTY-NOTICES.md"
+    "${licenses_dir}/Qt-third-party-notices.md"
+    "${licenses_dir}/CLI11-LICENSE.txt"
+    "${licenses_dir}/cscosine-LICENSE.txt"
+    "${licenses_dir}/libassert-LICENSE.txt"
+    "${licenses_dir}/cpptrace-LICENSE.txt"
+    "${licenses_dir}/libdwarf-COPYING.txt"
+    "${licenses_dir}/libdwarf-LIBDWARFCOPYRIGHT.txt"
+    "${licenses_dir}/zstd-LICENSE.txt"
+  DIRECTORY "${licenses_dir}/texts"
+  DESTINATION licenses
+)
